@@ -1,2 +1,2 @@
-# YuaHomePage
-YuaHomePage
+# ゆあちゃんのホームページ
+ゆあちゃんのホームページ
